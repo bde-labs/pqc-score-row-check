@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pqc-score-row-check"
+version = "0.1.0"
+description = "Offline checker for semantic-v1 TLS scanner score rows that answer hybrid and ML-KEM key exchange questions."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["post-quantum", "pqc", "ml-kem", "tls", "scanner", "json", "validation", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security :: Cryptography",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+pqc-score-row-check = "pqc_score_row_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/pqc-score-row-check"
+Repository = "https://github.com/bde-labs/pqc-score-row-check"
+Issues = "https://github.com/bde-labs/pqc-score-row-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["pqc_score_row_check*"]

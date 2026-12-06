@@ -1,0 +1,11 @@
+{
+  "scanner": "example-scanner 1.0",
+  "endpoint": "lab-endpoint-c",
+  "policy": "strict",
+  "question": "browser_like_outcome",
+  "truth": "yes",
+  "answer": "hybrid",
+  "status": "unstable",
+  "repetitions": [],
+  "notes": "made up"
+}

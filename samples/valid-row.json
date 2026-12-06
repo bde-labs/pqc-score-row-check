@@ -1,0 +1,11 @@
+{
+  "scanner": "example-scanner 1.0",
+  "endpoint": "lab-endpoint-a",
+  "policy": "strict",
+  "question": "hybrid_supported",
+  "truth": "yes",
+  "answer": "yes",
+  "status": "correct",
+  "repetitions": [],
+  "version": "semantic-v1"
+}

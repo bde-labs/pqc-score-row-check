@@ -1,0 +1,12 @@
+{
+  "scanner": "example-scanner 1.0",
+  "endpoint": "lab-endpoint-b",
+  "policy": "lenient",
+  "question": "retry_behaviour",
+  "truth": "retries_to_hybrid",
+  "answer": ["retries_to_hybrid", "unknown"],
+  "status": "unstable",
+  "repetitions": [{"answer": {"value": "retries_to_hybrid"}}, {"answer": {"value": "unknown"}}],
+  "stable": false,
+  "over_attestations": 0
+}
